@@ -8,6 +8,6 @@ asdfkjalsdfkjasdf
 
 
 
-[事件-邮件发送](事件-邮件发送.md)
+[事件-邮件发送](事件-邮件发送)
 
 asdfadff
